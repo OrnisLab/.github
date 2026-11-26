@@ -51,20 +51,9 @@ Each card opens the repositories in that domain. Every OrnisLab repository carri
 
 ## Projects
 
-> [!NOTE]
-> The first OrnisLab repositories are being prepared for release. Follow the organization to hear about them as they land.
-
-<!--
-  When repositories go public, replace the note above with a table like this one
-  and pin the flagship repositories on the organization page.
-  Describe each project in one plain sentence that says what it does and for whom.
-
 | Project | Domain | What it does | Status |
 | :-- | :-- | :-- | :-- |
-| [repo-name](https://github.com/OrnisLab/repo-name) | Guard | One sentence on what it does for the user. | ![stable](https://img.shields.io/badge/stable-2E9E6B?style=flat-square) |
-| [repo-name](https://github.com/OrnisLab/repo-name) | Recon | One sentence on what it does for the user. | ![beta](https://img.shields.io/badge/beta-F2B544?style=flat-square) |
-| [repo-name](https://github.com/OrnisLab/repo-name) | SecOps | One sentence on what it does for the user. | ![experimental](https://img.shields.io/badge/experimental-90A9C3?style=flat-square) |
--->
+| [2shell-advisories](https://github.com/OrnisLab/2shell-advisories) | Recon | Case files on the 2Shell vulnerabilities: root cause, exploitation, forensics and remediation. | ![stable](https://img.shields.io/badge/stable-2E9E6B?style=flat-square) |
 
 ## How we build
 
